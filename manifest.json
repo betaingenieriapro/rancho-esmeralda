@@ -1,0 +1,29 @@
+{
+ "name": "Rancho Esmeralda",
+ "short_name": "R. Esmeralda",
+ "description": "Catálogo de Rancho Esmeralda, ganadería y criadero",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1a0f08",
+ "theme_color": "#1a0f08",
+ "icons": [
+  {
+   "src": "icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-android.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
